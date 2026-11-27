@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Identifiez vos habitudes financières et découvrez des actions adaptées à votre quotidien. Diagnostic gratuit par Chez Sorhab.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>MONEY RESET — Diagnostic financier intelligent</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="top"><div class="wrap top-inner">
+    <div class="branding"><span class="logo" aria-hidden="true">S</span><div><strong>CHEZ SORHAB</strong><small>Apprendre. Agir. Évoluer.</small></div></div>
+    <span class="privacy"><span aria-hidden="true">◈</span> Réponses privées</span>
+  </div></header>
+  <main class="wrap">
+    <div class="layout">
+      <aside class="intro">
+        <div class="edition"><span></span> DIAGNOSTIC FINANCIER INTELLIGENT</div>
+        <h1>MONEY<br><em>RESET</em></h1>
+        <p>Fais le point sur tes habitudes financières et découvre par où commencer, quel que soit ton budget.</p>
+        <div class="art" aria-hidden="true"><div class="chart"><div class="columns"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="spark">✦</span></div></div>
+        <div class="intro-meta"><span>◷ &nbsp; Environ 4 min</span><span>◇ &nbsp; Gratuit</span></div>
+      </aside>
+      <section class="card" id="diagnostic" aria-label="Questionnaire financier">
+        <div class="progress-line"><span id="step"></span><span id="percent"></span></div>
+        <progress id="progress" aria-label="Réponses enregistrées" max="13" value="0"></progress>
+        <form id="question" novalidate>
+          <fieldset aria-describedby="hint error">
+            <legend id="question-title" tabindex="-1"></legend>
+            <p id="hint"></p>
+            <div id="options"></div>
+            <p id="error" role="alert"></p>
+          </fieldset>
+          <div class="actions"><button type="button" id="back" class="quiet">Précédent</button><button type="submit" id="next">Continuer</button></div>
+        </form>
+        <noscript>Active JavaScript pour effectuer le calcul dans ton navigateur.</noscript>
+      </section>
+    </div>
+    <section id="results" hidden aria-labelledby="result-title"></section>
+  </main>
+  <footer class="wrap footer"><span>© Chez Sorhab</span><span>Diagnostic pédagogique gratuit · Calcul effectué sur cet appareil</span></footer>
+</body>
+</html>
